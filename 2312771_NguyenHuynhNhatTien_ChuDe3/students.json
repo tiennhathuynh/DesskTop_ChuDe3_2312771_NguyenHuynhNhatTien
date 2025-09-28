@@ -1,0 +1,19 @@
+﻿{
+  "sinhvien": [
+    {
+      "MSSV": "123456",
+      "Hoten": "thai duy Quy",
+      "Tuoi": 21,
+      "Diem": 8.5,
+      "Tongiao": false
+
+    },
+    {
+      "MSSV": "2312771",
+      "Hoten": "Phan Thi Thanh Nga",
+      "Tuoi": 20,
+      "Diem": 9.0,
+      "TonGiao": true
+    }
+  ]
+}
